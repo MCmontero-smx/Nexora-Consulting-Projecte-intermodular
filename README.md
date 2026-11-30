@@ -1,7 +1,7 @@
 # Nexora-Consulting
 **Descripción:** Somos una consultora informática especializada en ofrecer soluciones tecnológicas para empresas y particulares. Nuestro objetivo es mejorar la productividad y la seguridad mediante servicios informáticos de calidad.
 
-## Miquel y Mario
+## Miquel
 
 *Lema:* "La tecnología al servicio de tus ideas."
 
