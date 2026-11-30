@@ -1,7 +1,7 @@
 # PRESENTACIÓN DEL CLIENTE: TRIADA SPORT
 
 **Consultora:** Nexora-Consulting | **Autor:** Miquel  
-> *Nota: Mario no ha hecho su parte*
+
 
 ---
 
